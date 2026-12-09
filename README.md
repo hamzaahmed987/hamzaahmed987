@@ -13,14 +13,6 @@
 
 Lead Product Engineer working with early-stage startups on live products. I take founders from first idea to production, with AI agents doing the work that used to need extra hires.
 
-### 🚀 Things I've built
-
-- **[Vizara](https://vizara.najam.pk)**: AI-powered visa service with an agent-driven workflow
-- **najam.pk**: company platform with an admin dashboard and an AI chatbot that captures client details
-- **Kirdar**: token-to-NFT shop (ERC-20 → ERC-721) deployed on Sepolia
-- **Multisig wallet**: 2-of-N approval wallet built with Foundry
-- **Raffle**: provably fair lottery contract using Chainlink VRF
-
 ### 🛠️ Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
