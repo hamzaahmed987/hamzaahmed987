@@ -8,7 +8,7 @@
 
 - 🌱 I’m currently learning **Typescript HTML & CSS**
 
-- 📫 How to reach me **gboy76304@gmail.com**
+- 📫 How to reach me **imhamzaahmed.dev@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
